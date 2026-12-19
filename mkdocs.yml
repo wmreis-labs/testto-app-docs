@@ -63,6 +63,7 @@ nav:
       - mudancas/index.md
       - Design docs:
           - mudancas/design/index.md
+          - Portal: mudancas/design/2026-12-19-portal.md
 
 extra:
   social:
