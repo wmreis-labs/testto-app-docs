@@ -1,0 +1,70 @@
+site_name: Portal Testto
+site_description: Documentação pública do portal da suíte Testto, que lista os produtos da empresa e abre cada um pela conta Testto.
+site_url: https://wmreis-labs.github.io/testto-app-docs/
+repo_url: https://github.com/wmreis-labs/testto-app-docs
+repo_name: wmreis-labs/testto-app-docs
+docs_dir: docs
+
+theme:
+  name: material
+  language: pt
+  font:
+    text: Inter
+    code: JetBrains Mono
+  palette:
+    - scheme: default
+      primary: custom
+      accent: custom
+      toggle:
+        icon: material/weather-night
+        name: Tema escuro
+    - scheme: slate
+      primary: custom
+      accent: custom
+      toggle:
+        icon: material/weather-sunny
+        name: Tema claro
+  features:
+    - navigation.instant
+    - navigation.tracking
+    - navigation.indexes
+    - navigation.top
+    - search.suggest
+    - content.code.copy
+    - toc.follow
+
+extra_css:
+  - stylesheets/testto.css
+  - https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600&display=swap
+
+plugins:
+  - search:
+      lang:
+        - pt
+        - en
+
+markdown_extensions:
+  - admonition
+  - attr_list
+  - md_in_html
+  - tables
+  - toc:
+      permalink: true
+  - pymdownx.details
+  - pymdownx.superfences:
+      custom_fences:
+        - name: mermaid
+          class: mermaid
+          format: !!python/name:pymdownx.superfences.fence_code_format
+
+nav:
+  - Início: index.md
+  - Mudanças:
+      - mudancas/index.md
+      - Design docs:
+          - mudancas/design/index.md
+
+extra:
+  social:
+    - icon: fontawesome/brands/github
+      link: https://github.com/wmreis-labs/testto-app-docs

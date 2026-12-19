@@ -1,0 +1,17 @@
+/* Tokens Testto (design system v1), sem a cor de um produto: a marca do portal ainda está em aberto no PRD. */
+:root, [data-md-color-scheme="default"] {
+  --md-primary-fg-color: #15171C;
+  --md-primary-fg-color--light: #2A2D35;
+  --md-primary-fg-color--dark: #0E1014;
+  --md-accent-fg-color: #2A2D35;
+  --md-typeset-a-color: #2A2D35;
+}
+[data-md-color-scheme="slate"] {
+  --md-primary-fg-color: #161920;
+  --md-primary-fg-color--light: #1B1F27;
+  --md-primary-fg-color--dark: #0E1014;
+  --md-accent-fg-color: #ECEEF2;
+  --md-typeset-a-color: #ECEEF2;
+  --md-default-bg-color: #0E1014;
+}
+.md-typeset h1, .md-typeset h2, .md-typeset h3, .md-header__title { font-family: "Space Grotesk", Inter, sans-serif; letter-spacing: -0.01em; }
